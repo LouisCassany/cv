@@ -21,20 +21,6 @@
         "subtitle": {
           "fr": "Modélisation et régulation de la glycémie pour le diabète de type 1",
           "en": "Glycemia modeling and regulation in type-1 diabetes"
-        },
-        "list": {
-          "fr": [
-            "Algorithmes de contrôle robuste",
-            "Simulations pré-cliniques",
-            "Modèles métaboliques incertains",
-            "Analyses pires-cas"
-          ],
-          "en": [
-            "Robust control",
-            "In silico simulations",
-            "Uncertain metabolic models",
-            "Analyse pires-cas"
-          ]
         }
       },
       {
@@ -114,16 +100,51 @@
         },
         "subtitle": {
           "fr": "Modélisation et contrôle d'une aile de kite destinée à la traction de navires",
+          "en": "Glycemia modeling and regulation in type-1 diabetes"
+        },
+        "list": {
+          "fr": [
+            "Contrôle commande robuste d'une aile de kite",
+            "Analyse de données, modélisation mathématique et traitement de signal",
+            "Collaboration (suivi de thèses) avec les partenaires académiques",
+            "Collecte et gestion des mesures expérimentales",
+            "Développement de serveurs de calcul, de stockage de données et d'interfaces utilisateur",
+            "Électronique embarquée, programmation de micro-contrôleurs"
+          ],
+          "en": [
+            "System control (tracking) and modeling of a tethered kite",
+            "Collaboration with academic partners",
+            "Management of experimental measurements, communication between systems and sensors",
+            "Servers and web interfaces development",
+            "Embedded electronics and MCU programming",
+            "Data analysis, modeling and signal processing"
+          ]
+        }
+      },
+      {
+        "date": {
+          "fr": "2019 - 2022",
+          "en": "juil 2022"
+        },
+        "location": {
+          "fr": "Laboratoire IMS",
+          "en": "IMS laboratory"
+        },
+        "title": {
+          "fr": "Chercheur en automatique",
+          "en": "Researcher in control theory (PhD)"
+        },
+        "subtitle": {
+          "fr": "Chercheur doctorant",
           "en": "Modelisation and control of a tethered kite for boat traction"
         },
         "list": {
           "fr": [
-            "Contrôle commande (suivi de trajectoire) et modélisation d'une aile de kite",
-            "Collaboration avec les partenaires académiques",
-            "Gestion des mesures expérimentales, communication entre systèmes et capteurs",
-            "Développement de serveurs et d'IHM pour client",
-            "Électronique embarquée, programmation de MCU",
-            "Analyse de données, modélisation et traitement de signal"
+            "Modélisation mathématique d'un patient diabétique",
+            "Traitement de données expérimentales",
+            "Conférences et publication d'articles scientifiques",
+            "Implémentation et simulation de modèles numériques",
+            "Algorithmes robustes de contrôle de la glycémie"
           ],
           "en": [
             "System control (tracking) and modeling of a tethered kite",
@@ -227,32 +248,22 @@
     "items": [
       {
         "title": {
-          "fr": "Automatique",
-          "en": "Control theory"
+          "fr": "Automatique et mathématiques",
+          "en": "Electronics"
         },
         "subtitle": {
-          "fr": "Automatique générale, commande robuste H∞, identification et modélisation de systèmes, modélisation d'incertitudes, contrôle commande, traitement de signal",
-          "en": "General control theory, robust control (QFT, CRONE, H∞), system identification and modeling, uncertainty modelling, command control, signal processing"
+          "fr": "Automatique générale, état de l'art et veille scientifique, identification et modélisation de systèmes complexes, traitement de signal, implémentation et simulation de modèles, optimisation numérique (gradients, moindres carrés etc.), IA (régressions, réseaux de neurones simples)",
+          "en": "PCB conception, electrical measurements, microcontroller operation and programmation, NMEA2000 protocol, modbus, CAN"
         }
       },
       {
         "title": {
-          "fr": "Technologies WEB",
-          "en": "WEB technologies"
-        },
-        "subtitle": {
-          "fr": "Frontend (TypeScript, React/Vue, HTML/CSS etc.), Backend (NodeJS, Express, base de données etc.)",
-          "en": "Frontend (TypeScript, React/Vue, HTML/CSS etc.), Backend (NodeJS, Express, database etc.)"
-        }
-      },
-      {
-        "title": {
-          "fr": "Informatique",
+          "fr": "Informatique/développement logiciel",
           "en": "Computing"
         },
         "subtitle": {
-          "fr": "Docker, C/C++, Python, Rust, Golang, Matlab/Simulink, LaTeX, Arduino/Raspberry, linux, bash, Git",
-          "en": "Docker, C/C++, Python, Rust, Golang, Matlab/Simulink, LaTeX, Arduino/Raspberry, linux, bash, Git"
+          "fr": "Programation (C/C++, C#, python, rust, golang, JS/TS, matlab), développement logiciel (docker, git, linux, bash, déploiement systemd/nginx, CI/CD, API REST), rédaction scientifique (latex), développement embarqué (Arduino, Raspberry Pi, STM32)",
+          "en": "Docker, C/C++, C#, Python, Rust, Golang, Matlab/Simulink, LaTeX, Arduino/Raspberry, linux, bash, Git"
         }
       },
       {
@@ -261,8 +272,18 @@
           "en": "Electronics"
         },
         "subtitle": {
-          "fr": "Conception de PCB, mesures électriques, utilisation et programmation de micro-contrôleurs, protocole NMEA2000, modbus, CAN",
+          "fr": "Conception de PCB, mesures électriques, utilisation et programmation de micro-contrôleurs",
           "en": "PCB conception, electrical measurements, microcontroller operation and programmation, NMEA2000 protocol, modbus, CAN"
+        }
+      },
+      {
+        "title": {
+          "fr": "Technologies WEB",
+          "en": "WEB technologies"
+        },
+        "subtitle": {
+          "fr": "Frontend (TypeScript, React/Vue, HTML/CSS etc.), backend (NodeJS, Express, base de données etc.)",
+          "en": "Frontend (TypeScript, React/Vue, HTML/CSS etc.), Backend (NodeJS, Express, database etc.)"
         }
       },
       {
@@ -274,23 +295,23 @@
           "fr": "Français (langue maternelle), anglais courant (score TOEIC de 965)",
           "en": "French mother tongue, fluent English (TOEIC score of 965)"
         }
-      },
+      }
+    ]
+  },
+  {
+    "title": {
+      "fr": "Loisirs et intérêts",
+      "en": "Publications"
+    },
+    "items": [
       {
-        "title": {
-          "fr": "Loisirs et intérêts",
-          "en": "Interests and hobbies"
-        },
         "list": {
           "fr": [
             "Scoutisme : 2004-2020, chef et responsable de camps d'été pendant 4 ans, référent national pédagogique pendant 3 ans, éditeur en chef de la newsletter nationale pédagogique pendant 1 an",
-            "Applications web diverses, projets raspberry pi",
+            "Programmation, applications web diverses, projets raspberry pi",
             "VTT, randonnée, photographie ornithologique"
           ],
-          "en": [
-            "Boy scout: 2004-2020, chief and summer camp supervisor for 4 years, national pedagogical referent for 3 years, editor-in-chief for the national pedagogical newsletter (one year)",
-            "Web development/applications, raspberry pi projects",
-            "Biking, hiking, ornithology photography"
-          ]
+          "en": []
         }
       }
     ]

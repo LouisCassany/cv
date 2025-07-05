@@ -10,7 +10,8 @@ function generate_html(lang, page_name) {
   const education = add_section(cv[0], lang);
   const experience = add_section(cv[1], lang);
   const skills = add_section(cv[2], lang);
-  const publications = add_section(cv[3], lang);
+  const loisirs = add_section(cv[3], lang);
+  const publications = add_section(cv[4], lang);
 
   const title = lang == "fr" ? "Docteur en automatique" : "Control systems engineer (PhD)";
 
@@ -31,7 +32,7 @@ function generate_html(lang, page_name) {
 @media print {
     @page {
         size: A4 portrait;
-        margin: 1cm 0cm;
+        margin: 1.5cm 0cm;
     }
 
     .print {
@@ -54,7 +55,7 @@ function generate_html(lang, page_name) {
 </style>
 
 <body>
-  <div class="flex justify-center items-center print:mt-0 px-4 sm:px-8">
+  <div class="flex justify-center items-center print:mt-0 px-4 sm:px-8 mb-6">
   
 
 <div class="flex sm:space-x-16 justify-between w-full sm:justify-center">
@@ -62,15 +63,17 @@ function generate_html(lang, page_name) {
     <div class="flex flex-col items-end text-right justify-start print:justify-start">
       <span class="text-xl sm:text-4xl"> Louis CASSANY </span>
       <span class="text-md sm:text-xl text-blue-900 font-bold "> ${title} </span>
+      <span>4 rue Félix Arnaudin 33470 le Teich</span>
       <span> cassany.louis@gmail.com </span>
       <span> (+33) 6 45 32 03 41</span>
     </div>
+</div>
   </div>
-  </div>
-  <div class="print:columns-2 lg:columns-2 px-4 sm:px-8 xl:w-9/12 mx-auto pb-8 xl:text-xl" id="cv">
+  <div class="print:columns-1 lg:columns-1 px-4 sm:px-8 xl:w-9/12 mx-auto pb-8 xl:text-xl" id="cv">
     ${education}
     ${experience}
     ${skills}
+    ${loisirs}
     ${publications}
   </div>
 </body>
@@ -87,7 +90,7 @@ function add_section(section, lang) {
   let flag = false;
 
   for (const item of section.items) {
-    html += `<div class="px-2 flex flex-col w-full my-2 md:px-8 item">`;
+    html += `<div class="px-2 flex flex-col w-full my-2 md:px-8 item print:break-inside-avoid">`;
     if (!flag) {
       html += `<h1 class="lg:text-2xl text-2xl font-bold">${section.title[lang]}</h1>`;
       // html += `<hr class="h-[3px] bg-blue-900 mb-4 border-0"/>`;
