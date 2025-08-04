@@ -1,8 +1,8 @@
 [
   {
     "title": {
-      "fr": "Formation",
-      "en": "Education"
+      "fr": "• Formation",
+      "en": "• Education"
     },
     "items": [
       {
@@ -81,13 +81,13 @@
   },
   {
     "title": {
-      "fr": "Expérience professionnelle",
-      "en": "Professional experience"
+      "fr": "• Expérience professionnelle",
+      "en": "• Professional experience"
     },
     "items": [
       {
         "date": {
-          "fr": "déc 2022",
+          "fr": "déc 2022 - Aujourd'hui",
           "en": "dec 2022 - now"
         },
         "location": {
@@ -140,11 +140,11 @@
         },
         "list": {
           "fr": [
-            "Modélisation mathématique d'un patient diabétique",
-            "Traitement de données expérimentales",
-            "Conférences et publication d'articles scientifiques",
+            "Synthèse d'un PID robuste et d'un régulateur H∞",
+            "Calcul d'un modèle mathématique incertain",
             "Implémentation et simulation de modèles numériques",
-            "Algorithmes robustes de contrôle de la glycémie"
+            "Traitement de données expérimentales",
+            "Conférences et publication d'articles scientifiques"
           ],
           "en": [
             "System control (tracking) and modeling of a tethered kite",
@@ -242,8 +242,8 @@
   },
   {
     "title": {
-      "fr": "Compétences",
-      "en": "Technical skills"
+      "fr": "• Compétences",
+      "en": "• Technical skills"
     },
     "items": [
       {
@@ -252,7 +252,7 @@
           "en": "Electronics"
         },
         "subtitle": {
-          "fr": "Automatique générale, état de l'art et veille scientifique, identification et modélisation de systèmes complexes, traitement de signal, implémentation et simulation de modèles, optimisation numérique (gradients, moindres carrés etc.), IA (régressions, réseaux de neurones simples)",
+          "fr": "Automatique générale (PID, analyse fréquentielle etc.), état de l'art et veille scientifique, identification et modélisation de systèmes complexes, traitement de signal, implémentation et simulation de modèles, optimisation numérique.",
           "en": "PCB conception, electrical measurements, microcontroller operation and programmation, NMEA2000 protocol, modbus, CAN"
         }
       },
@@ -262,7 +262,7 @@
           "en": "Computing"
         },
         "subtitle": {
-          "fr": "Programation (C/C++, C#, python, rust, golang, JS/TS, matlab), développement logiciel (docker, git, linux, bash, déploiement systemd/nginx, CI/CD, API REST), rédaction scientifique (latex), développement embarqué (Arduino, Raspberry Pi, STM32)",
+          "fr": "Programation (C/C++, python, Matlab/Simulink, rust, golang, JS/TS), développement logiciel (docker, git, linux, bash), rédaction scientifique (latex), développement embarqué (Arduino, Raspberry Pi, STM32)",
           "en": "Docker, C/C++, C#, Python, Rust, Golang, Matlab/Simulink, LaTeX, Arduino/Raspberry, linux, bash, Git"
         }
       },
@@ -300,7 +300,7 @@
   },
   {
     "title": {
-      "fr": "Loisirs et intérêts",
+      "fr": "• Loisirs et intérêts",
       "en": "Publications"
     },
     "items": [
@@ -318,7 +318,7 @@
   },
   {
     "title": {
-      "fr": "Publications",
+      "fr": "• Publications",
       "en": "Publications"
     },
     "items": [
