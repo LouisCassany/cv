@@ -11,99 +11,72 @@
   <link rel="stylesheet" href="./styles.css">
 </head>
 
-<style>
-@media print {
-    @page {
-        size: A4 portrait;
-        margin: 1.5cm 0cm;
-    }
-
-    .print {
-        display: revert;
-    }
-
-    .no-print {
-        display: none;
-    }
-
-    /* h1,
-    h2,
-    h3,
-    h4,
-    caption {
-        page-break-after: avoid;
-    } */
-
-}
-</style>
-
 <body>
-  <div class="flex justify-center items-center print:mt-0 px-4 sm:px-8 mb-6">
-  
-
-<div class="flex sm:space-x-16 justify-between w-full sm:justify-center">
-    <img src="./photo_cv.jpg" class="h-24 sm:h-36 rounded-lg shadow-2xl my-auto" />
-    <div class="flex flex-col items-end text-right justify-start print:justify-start">
-      <span class="text-xl sm:text-4xl"> Louis CASSANY </span>
-      <span class="text-md sm:text-xl text-blue-900 font-bold "> Docteur en automatique </span>
+  <header class="cv-header">
+    <img src="./photo_cv.jpg" alt="Portrait of Louis Cassany" class="cv-photo" />
+    <div class="cv-contact">
+      <span class="cv-name">Louis CASSANY</span>
+      <span class="cv-title text-blue-900">Docteur en automatique</span>
       <span>4 rue Félix Arnaudin 33470 le Teich</span>
-      <span> cassany.louis@gmail.com </span>
-      <span> (+33) 6 45 32 03 41</span>
+      <span>cassany.louis@gmail.com</span>
+      <span>(+33) 6 45 32 03 41</span>
     </div>
-</div>
-  </div>
-  <div class="print:columns-1 lg:columns-1 px-4 sm:px-8 xl:w-9/12 mx-auto pb-8 xl:text-xl" id="cv">
-    <div><div class="px-2 flex flex-col w-full my-2 md:px-8 item print:break-inside-avoid"><h1 class="lg:text-2xl text-2xl font-bold">• Formation</h1><div class="flex justify-between items-center">
-                <h2 class="lg:text-xl text-lg font-bold text-blue-900">Doctorat en automatique</h2>
-                <span class="text-sm whitespace-nowrap">2019-2022</span>
-              </div><div class="font-bold">Université de Bordeaux - laboratoire IMS</div><div class="whitespace-pre-line">Modélisation et régulation de la glycémie pour le diabète de type 1</div></div><div class="px-2 flex flex-col w-full my-2 md:px-8 item print:break-inside-avoid"><div class="flex justify-between items-center">
-                <h2 class="lg:text-xl text-lg font-bold text-blue-900">Master AM2AS</h2>
-                <span class="text-sm whitespace-nowrap">2016-2018</span>
-              </div><div class="font-bold">Université de Bordeaux</div><div class="whitespace-pre-line">Automatique et Mécatronique pour l'Automobile, l'Aéronautique et le Spatial</div></div><div class="px-2 flex flex-col w-full my-2 md:px-8 item print:break-inside-avoid"><div class="flex justify-between items-center">
-                <h2 class="lg:text-xl text-lg font-bold text-blue-900">License EEA</h2>
-                <span class="text-sm whitespace-nowrap">2015-2016</span>
-              </div><div class="font-bold">Université de Bordeaux</div><div class="whitespace-pre-line">Électronique, Életrotechnique et Automatique</div></div><div class="px-2 flex flex-col w-full my-2 md:px-8 item print:break-inside-avoid"><div class="flex justify-between items-center">
-                <h2 class="lg:text-xl text-lg font-bold text-blue-900">DUT GEII</h2>
-                <span class="text-sm whitespace-nowrap">2013-2015</span>
-              </div><div class="font-bold">Université de Bordeaux</div><div class="whitespace-pre-line">Génie Électrique et Informatique Industrielle</div></div></div>
-    <div><div class="px-2 flex flex-col w-full my-2 md:px-8 item print:break-inside-avoid"><h1 class="lg:text-2xl text-2xl font-bold">• Expérience professionnelle</h1><div class="flex justify-between items-center">
-                <h2 class="lg:text-xl text-lg font-bold text-blue-900">Ingénieur en automatique et informatique</h2>
-                <span class="text-sm whitespace-nowrap">déc 2022 - Aujourd'hui</span>
-              </div><div class="font-bold">Beyond the Sea</div><div class="whitespace-pre-line">Modélisation et contrôle d'une aile de kite destinée à la traction de navires</div><ul class="marker:text-blue-900 list-inside list-disc"><li>Contrôle commande robuste d'une aile de kite</li><li>Analyse de données, modélisation mathématique et traitement de signal</li><li>Collaboration (suivi de thèses) avec les partenaires académiques</li><li>Collecte et gestion des mesures expérimentales</li><li>Développement de serveurs de calcul, de stockage de données et d'interfaces utilisateur</li><li>Électronique embarquée, programmation de micro-contrôleurs</li></ul></div><div class="px-2 flex flex-col w-full my-2 md:px-8 item print:break-inside-avoid"><div class="flex justify-between items-center">
-                <h2 class="lg:text-xl text-lg font-bold text-blue-900">Chercheur en automatique</h2>
-                <span class="text-sm whitespace-nowrap">2019 - 2022</span>
-              </div><div class="font-bold">Laboratoire IMS</div><div class="whitespace-pre-line">Chercheur doctorant</div><ul class="marker:text-blue-900 list-inside list-disc"><li>Synthèse d'un PID robuste et d'un régulateur H∞</li><li>Calcul d'un modèle mathématique incertain</li><li>Implémentation et simulation de modèles numériques</li><li>Traitement de données expérimentales</li><li>Conférences et publication d'articles scientifiques</li></ul></div><div class="px-2 flex flex-col w-full my-2 md:px-8 item print:break-inside-avoid"><div class="flex justify-between items-center">
-                <h2 class="lg:text-xl text-lg font-bold text-blue-900">Enseignement</h2>
-                <span class="text-sm whitespace-nowrap">2020-2022</span>
-              </div><div class="font-bold">Université de Bordeaux, 64h par année</div><div class="whitespace-pre-line">Automatique et électronique, niveau License/Master</div></div><div class="px-2 flex flex-col w-full my-2 md:px-8 item print:break-inside-avoid"><div class="flex justify-between items-center">
-                <h2 class="lg:text-xl text-lg font-bold text-blue-900">Stage en automatique</h2>
-                <span class="text-sm whitespace-nowrap">2018 - 5 mois</span>
-              </div><div class="font-bold">Laboratoire IMS</div><div class="whitespace-pre-line">Design et analyse d'algorithmes d'évitement d'obstacles pour les véhicules autonomes</div><ul class="marker:text-blue-900 list-inside list-disc"><li>Planification de trajectoire (courbes de Bézier et champs de potentiels)</li><li>Optimisation sous contraintes (Lagrangien)</li></ul></div><div class="px-2 flex flex-col w-full my-2 md:px-8 item print:break-inside-avoid"><div class="flex justify-between items-center">
-                <h2 class="lg:text-xl text-lg font-bold text-blue-900">Stage en éléctronique</h2>
-                <span class="text-sm whitespace-nowrap">2017 - 2 mois</span>
-              </div><div class="font-bold">Laboratoire CENBG</div><div class="whitespace-pre-line">Conception et réalisation (PCB) d'un séquenceur de tensions 0-600 V</div></div><div class="px-2 flex flex-col w-full my-2 md:px-8 item print:break-inside-avoid"><div class="flex justify-between items-center">
-                <h2 class="lg:text-xl text-lg font-bold text-blue-900">Stage en éléctronique</h2>
-                <span class="text-sm whitespace-nowrap">2015 - 5 mois</span>
-              </div><div class="font-bold">CERN</div><div class="whitespace-pre-line">Mesure et ajustements sur un générateur PFN utilisé sur le Proton Synchrotron Booster</div></div></div>
-    <div><div class="px-2 flex flex-col w-full my-2 md:px-8 item print:break-inside-avoid"><h1 class="lg:text-2xl text-2xl font-bold">• Compétences</h1><div class="flex justify-between items-center">
-                <h2 class="lg:text-xl text-lg font-bold text-blue-900">Automatique et mathématiques</h2>
+  </header>
+  <main class="cv-content" id="cv">
+    <section class="cv-section"><h2 class="cv-section-title">• Formation</h2><article class="cv-item"><div class="cv-item-heading">
+                <h3 class="cv-item-title text-blue-900">Doctorat en automatique</h3>
+                <span class="cv-item-date">2019-2022</span>
+              </div><div class="cv-item-location">Université de Bordeaux - laboratoire IMS</div><div class="cv-item-subtitle">Modélisation et régulation de la glycémie pour le diabète de type 1</div></article><article class="cv-item"><div class="cv-item-heading">
+                <h3 class="cv-item-title text-blue-900">Master AM2AS</h3>
+                <span class="cv-item-date">2016-2018</span>
+              </div><div class="cv-item-location">Université de Bordeaux</div><div class="cv-item-subtitle">Automatique et Mécatronique pour l'Automobile, l'Aéronautique et le Spatial</div></article><article class="cv-item"><div class="cv-item-heading">
+                <h3 class="cv-item-title text-blue-900">License EEA</h3>
+                <span class="cv-item-date">2015-2016</span>
+              </div><div class="cv-item-location">Université de Bordeaux</div><div class="cv-item-subtitle">Électronique, Életrotechnique et Automatique</div></article><article class="cv-item"><div class="cv-item-heading">
+                <h3 class="cv-item-title text-blue-900">DUT GEII</h3>
+                <span class="cv-item-date">2013-2015</span>
+              </div><div class="cv-item-location">Université de Bordeaux</div><div class="cv-item-subtitle">Génie Électrique et Informatique Industrielle</div></article></section>
+<section class="cv-section"><h2 class="cv-section-title">• Expérience professionnelle</h2><article class="cv-item"><div class="cv-item-heading">
+                <h3 class="cv-item-title text-blue-900">Ingénieur mécatronique</h3>
+                <span class="cv-item-date">mars 2026 - aujourd'hui</span>
+              </div><div class="cv-item-location">Roxel France</div><ul class="cv-item-list marker:text-blue-900"><li>Automatique générale</li><li>Électronique générale</li><li>Ingénieurie des systèmes</li></ul></article><article class="cv-item"><div class="cv-item-heading">
+                <h3 class="cv-item-title text-blue-900">Ingénieur en automatique et informatique</h3>
+                <span class="cv-item-date">déc 2022 - mars 2026</span>
+              </div><div class="cv-item-location">Beyond the Sea</div><div class="cv-item-subtitle">Modélisation et contrôle d'une aile de kite destinée à la traction de navires</div><ul class="cv-item-list marker:text-blue-900"><li>Contrôle commande robuste d'une aile de kite</li><li>Analyse de données, modélisation mathématique et traitement de signal</li><li>Collaboration (suivi de thèses) avec les partenaires académiques</li><li>Collecte et gestion des mesures expérimentales</li><li>Développement de serveurs de calcul, de stockage de données et d'interfaces utilisateur</li><li>Électronique embarquée, programmation de micro-contrôleurs</li></ul></article><article class="cv-item"><div class="cv-item-heading">
+                <h3 class="cv-item-title text-blue-900">Chercheur en automatique</h3>
+                <span class="cv-item-date">2019 - 2022</span>
+              </div><div class="cv-item-location">Laboratoire IMS</div><div class="cv-item-subtitle">Chercheur doctorant</div><ul class="cv-item-list marker:text-blue-900"><li>Synthèse d'un PID robuste et d'un régulateur H∞</li><li>Calcul d'un modèle mathématique incertain</li><li>Implémentation et simulation de modèles numériques</li><li>Traitement de données expérimentales</li><li>Conférences et publication d'articles scientifiques</li></ul></article><article class="cv-item"><div class="cv-item-heading">
+                <h3 class="cv-item-title text-blue-900">Enseignement</h3>
+                <span class="cv-item-date">2020-2022</span>
+              </div><div class="cv-item-location">Université de Bordeaux, 64h par année</div><div class="cv-item-subtitle">Automatique et électronique, niveau License/Master</div></article><article class="cv-item"><div class="cv-item-heading">
+                <h3 class="cv-item-title text-blue-900">Stage en automatique</h3>
+                <span class="cv-item-date">2018 - 5 mois</span>
+              </div><div class="cv-item-location">Laboratoire IMS</div><div class="cv-item-subtitle">Design et analyse d'algorithmes d'évitement d'obstacles pour les véhicules autonomes</div><ul class="cv-item-list marker:text-blue-900"><li>Planification de trajectoire (courbes de Bézier et champs de potentiels)</li><li>Optimisation sous contraintes (Lagrangien)</li></ul></article><article class="cv-item"><div class="cv-item-heading">
+                <h3 class="cv-item-title text-blue-900">Stage en éléctronique</h3>
+                <span class="cv-item-date">2017 - 2 mois</span>
+              </div><div class="cv-item-location">Laboratoire CENBG</div><div class="cv-item-subtitle">Conception et réalisation (PCB) d'un séquenceur de tensions 0-600 V</div></article><article class="cv-item"><div class="cv-item-heading">
+                <h3 class="cv-item-title text-blue-900">Stage en éléctronique</h3>
+                <span class="cv-item-date">2015 - 5 mois</span>
+              </div><div class="cv-item-location">CERN</div><div class="cv-item-subtitle">Mesure et ajustements sur un générateur PFN utilisé sur le Proton Synchrotron Booster</div></article></section>
+<section class="cv-section"><h2 class="cv-section-title">• Compétences</h2><article class="cv-item"><div class="cv-item-heading">
+                <h3 class="cv-item-title text-blue-900">Automatique et mathématiques</h3>
                 
-              </div><div class="whitespace-pre-line">Automatique générale (PID, analyse fréquentielle etc.), état de l'art et veille scientifique, identification et modélisation de systèmes complexes, traitement de signal, implémentation et simulation de modèles, optimisation numérique.</div></div><div class="px-2 flex flex-col w-full my-2 md:px-8 item print:break-inside-avoid"><div class="flex justify-between items-center">
-                <h2 class="lg:text-xl text-lg font-bold text-blue-900">Informatique/développement logiciel</h2>
+              </div><div class="cv-item-subtitle">Automatique générale (PID, analyse fréquentielle etc.), état de l'art et veille scientifique, identification et modélisation de systèmes complexes, traitement de signal, implémentation et simulation de modèles, optimisation numérique.</div></article><article class="cv-item"><div class="cv-item-heading">
+                <h3 class="cv-item-title text-blue-900">Informatique/développement logiciel</h3>
                 
-              </div><div class="whitespace-pre-line">Programation (C/C++, python, Matlab/Simulink, rust, golang, JS/TS), développement logiciel (docker, git, linux, bash), rédaction scientifique (latex), développement embarqué (Arduino, Raspberry Pi, STM32)</div></div><div class="px-2 flex flex-col w-full my-2 md:px-8 item print:break-inside-avoid"><div class="flex justify-between items-center">
-                <h2 class="lg:text-xl text-lg font-bold text-blue-900">Électronique</h2>
+              </div><div class="cv-item-subtitle">Programation (C/C++, python, Matlab/Simulink, rust, golang, JS/TS), développement logiciel (docker, git, linux, bash), rédaction scientifique (latex), développement embarqué (Arduino, Raspberry Pi, STM32)</div></article><article class="cv-item"><div class="cv-item-heading">
+                <h3 class="cv-item-title text-blue-900">Électronique</h3>
                 
-              </div><div class="whitespace-pre-line">Conception de PCB, mesures électriques, utilisation et programmation de micro-contrôleurs</div></div><div class="px-2 flex flex-col w-full my-2 md:px-8 item print:break-inside-avoid"><div class="flex justify-between items-center">
-                <h2 class="lg:text-xl text-lg font-bold text-blue-900">Technologies WEB</h2>
+              </div><div class="cv-item-subtitle">Conception de PCB, mesures électriques, utilisation et programmation de micro-contrôleurs</div></article><article class="cv-item"><div class="cv-item-heading">
+                <h3 class="cv-item-title text-blue-900">Technologies WEB</h3>
                 
-              </div><div class="whitespace-pre-line">Frontend (TypeScript, React/Vue, HTML/CSS etc.), backend (NodeJS, Express, base de données etc.)</div></div><div class="px-2 flex flex-col w-full my-2 md:px-8 item print:break-inside-avoid"><div class="flex justify-between items-center">
-                <h2 class="lg:text-xl text-lg font-bold text-blue-900">Langues</h2>
+              </div><div class="cv-item-subtitle">Frontend (TypeScript, React/Vue, HTML/CSS etc.), backend (NodeJS, Express, base de données etc.)</div></article><article class="cv-item"><div class="cv-item-heading">
+                <h3 class="cv-item-title text-blue-900">Langues</h3>
                 
-              </div><div class="whitespace-pre-line">Français (langue maternelle), anglais courant (score TOEIC de 965)</div></div></div>
-    <div><div class="px-2 flex flex-col w-full my-2 md:px-8 item print:break-inside-avoid"><h1 class="lg:text-2xl text-2xl font-bold">• Loisirs et intérêts</h1><ul class="marker:text-blue-900 list-inside list-disc"><li>Scoutisme : 2004-2020, chef et responsable de camps d'été pendant 4 ans, référent national pédagogique pendant 3 ans, éditeur en chef de la newsletter nationale pédagogique pendant 1 an</li><li>Programmation, applications web diverses, projets raspberry pi</li><li>VTT, randonnée, photographie ornithologique</li></ul></div></div>
-    <div><div class="px-2 flex flex-col w-full my-2 md:px-8 item print:break-inside-avoid"><h1 class="lg:text-2xl text-2xl font-bold">• Publications</h1><ul class="marker:text-blue-900 list-inside list-disc"><li>L. Cassany et al. A Robust Control solution for Glycaemia Regulation of Type-1 Diabetes Mellitus. In IEEE European Control Conference, IEEE European Control Conference, Rotterdam, Netherlands, June 2021. IEEE</li><li>L. Cassany et al. A Robust H∞ Control Approach for Blood Glucose Regulation in Type-1 Diabetes. In IFAC, editor, 11th IFAC Symposium on Biological and Medical Systems, volume - of 11th IFAC Symposium on Biological and Medical Systems, Ghent, Belgium, Sept. 2021. IFAC, IFAC</li><li>J. Moreau, P. Melchior, S. Victor, L. Cassany, et al. Reactive path planning in intersection for autonomous vehicle. In 9th IFAC Symposium on Advances in Automotive Control AAC 2019, volume 52, pages 109–114, Orléans, France, June 2019. Elsevier</li><li>L. Olçomendy, L. Cassany, A. Pirog, R. Franco, et al. Towards the Integration of an Islet- Based Biosensor in Closed-Loop Therapies for Patients With Type 1 Diabetes. Frontiers in Endocrinology, 13, Apr. 2022</li><li>L. Olçomendy, A. Pirog, F. Lebreton, M. Jaffredo, L. Cassany, et al. Integrating an Islet- Based Biosensor in the Artificial Pancreas: In Silico Proof-of-Concept. IEEE Transactions on Biomedical Engineering, 69(2):899–909, Feb. 2022.,</li></ul></div></div>
-  </div>
+              </div><div class="cv-item-subtitle">Français (langue maternelle), anglais courant (score TOEIC de 965)</div></article></section>
+<section class="cv-section"><h2 class="cv-section-title">• Loisirs et intérêts</h2><article class="cv-item"><ul class="cv-item-list marker:text-blue-900"><li>Scoutisme : 2004-2020, chef et responsable de camps d'été pendant 4 ans, référent national pédagogique pendant 3 ans, éditeur en chef de la newsletter nationale pédagogique pendant 1 an</li><li>Programmation, applications web diverses, projets raspberry pi</li><li>VTT, randonnée, photographie ornithologique</li></ul></article></section>
+<section class="cv-section"><h2 class="cv-section-title">• Publications</h2><article class="cv-item"><ul class="cv-item-list marker:text-blue-900"><li>L. Cassany et al. A Robust Control solution for Glycaemia Regulation of Type-1 Diabetes Mellitus. In IEEE European Control Conference, IEEE European Control Conference, Rotterdam, Netherlands, June 2021. IEEE</li><li>L. Cassany et al. A Robust H∞ Control Approach for Blood Glucose Regulation in Type-1 Diabetes. In IFAC, editor, 11th IFAC Symposium on Biological and Medical Systems, volume - of 11th IFAC Symposium on Biological and Medical Systems, Ghent, Belgium, Sept. 2021. IFAC, IFAC</li><li>J. Moreau, P. Melchior, S. Victor, L. Cassany, et al. Reactive path planning in intersection for autonomous vehicle. In 9th IFAC Symposium on Advances in Automotive Control AAC 2019, volume 52, pages 109–114, Orléans, France, June 2019. Elsevier</li><li>L. Olçomendy, L. Cassany, A. Pirog, R. Franco, et al. Towards the Integration of an Islet- Based Biosensor in Closed-Loop Therapies for Patients With Type 1 Diabetes. Frontiers in Endocrinology, 13, Apr. 2022</li><li>L. Olçomendy, A. Pirog, F. Lebreton, M. Jaffredo, L. Cassany, et al. Integrating an Islet- Based Biosensor in the Artificial Pancreas: In Silico Proof-of-Concept. IEEE Transactions on Biomedical Engineering, 69(2):899–909, Feb. 2022.,</li></ul></article></section>
+  </main>
 </body>
 
 </html>

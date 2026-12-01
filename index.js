@@ -1,23 +1,17 @@
-import { writeFileSync } from "fs";
-import fs from "fs";
+import { readFileSync, writeFileSync } from "fs";
 
-const cv = JSON.parse(fs.readFileSync("./cv.json", "utf-8"));
+const cv = JSON.parse(readFileSync("./cv.json", "utf-8"));
 
 generate_html("fr", "./fr.html");
 generate_html("en", "./en.html");
 
 function generate_html(lang, page_name) {
-  const education = add_section(cv[0], lang);
-  const experience = add_section(cv[1], lang);
-  const skills = add_section(cv[2], lang);
-  const loisirs = add_section(cv[3], lang);
-  const publications = add_section(cv[4], lang);
-
   const title = lang == "fr" ? "Docteur en automatique" : "Control systems engineer (PhD)";
+  const sections = cv.map((section) => add_section(section, lang));
 
   let html = `
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="${lang}">
 
 <head>
   <meta charset="UTF-8">
@@ -28,54 +22,20 @@ function generate_html(lang, page_name) {
   <link rel="stylesheet" href="./styles.css">
 </head>
 
-<style>
-@media print {
-    @page {
-        size: A4 portrait;
-        margin: 1.5cm 0cm;
-    }
-
-    .print {
-        display: revert;
-    }
-
-    .no-print {
-        display: none;
-    }
-
-    /* h1,
-    h2,
-    h3,
-    h4,
-    caption {
-        page-break-after: avoid;
-    } */
-
-}
-</style>
-
 <body>
-  <div class="flex justify-center items-center print:mt-0 px-4 sm:px-8 mb-6">
-  
-
-<div class="flex sm:space-x-16 justify-between w-full sm:justify-center">
-    <img src="./photo_cv.jpg" class="h-24 sm:h-36 rounded-lg shadow-2xl my-auto" />
-    <div class="flex flex-col items-end text-right justify-start print:justify-start">
-      <span class="text-xl sm:text-4xl"> Louis CASSANY </span>
-      <span class="text-md sm:text-xl text-blue-900 font-bold "> ${title} </span>
+  <header class="cv-header">
+    <img src="./photo_cv.jpg" alt="Portrait of Louis Cassany" class="cv-photo" />
+    <div class="cv-contact">
+      <span class="cv-name">Louis CASSANY</span>
+      <span class="cv-title text-blue-900">${title}</span>
       <span>4 rue Félix Arnaudin 33470 le Teich</span>
-      <span> cassany.louis@gmail.com </span>
-      <span> (+33) 6 45 32 03 41</span>
+      <span>cassany.louis@gmail.com</span>
+      <span>(+33) 6 45 32 03 41</span>
     </div>
-</div>
-  </div>
-  <div class="print:columns-1 lg:columns-1 px-4 sm:px-8 xl:w-9/12 mx-auto pb-8 xl:text-xl" id="cv">
-    ${education}
-    ${experience}
-    ${skills}
-    ${loisirs}
-    ${publications}
-  </div>
+  </header>
+  <main class="cv-content" id="cv">
+    ${sections.join("\n")}
+  </main>
 </body>
 
 </html>`;
@@ -86,33 +46,28 @@ function generate_html(lang, page_name) {
 
 
 function add_section(section, lang) {
-  let html = `<div>`;
-  let flag = false;
+  let html = `<section class="cv-section">`;
+  html += `<h2 class="cv-section-title">${section.title[lang]}</h2>`;
 
   for (const item of section.items) {
-    html += `<div class="px-2 flex flex-col w-full my-2 md:px-8 item print:break-inside-avoid">`;
-    if (!flag) {
-      html += `<h1 class="lg:text-2xl text-2xl font-bold">${section.title[lang]}</h1>`;
-      // html += `<hr class="h-[3px] bg-blue-900 mb-4 border-0"/>`;
-      flag = true;
-    }
+    html += `<article class="cv-item">`;
     if (item.date || item.title)
-      html += `<div class="flex justify-between items-center">
-                <h2 class="lg:text-xl text-lg font-bold text-blue-900">${item.title[lang]}</h2>
-                ${item.date ? `<span class="text-sm whitespace-nowrap">${item.date[lang]}</span>` : ""}
+      html += `<div class="cv-item-heading">
+                <h3 class="cv-item-title text-blue-900">${item.title[lang]}</h3>
+                ${item.date ? `<span class="cv-item-date">${item.date[lang]}</span>` : ""}
               </div>`;
-    if (item.location) html += `<div class="font-bold">${item.location[lang]}</div>`;
-    if (item.subtitle) html += `<div class="whitespace-pre-line">${item.subtitle[lang]}</div>`;
+    if (item.location) html += `<div class="cv-item-location">${item.location[lang]}</div>`;
+    if (item.subtitle) html += `<div class="cv-item-subtitle">${item.subtitle[lang]}</div>`;
     if (item.list) {
-      html += `<ul class="marker:text-blue-900 list-inside list-disc">`;
+      html += `<ul class="cv-item-list marker:text-blue-900">`;
       for (const listItem of item.list[lang]) {
         html += `<li>${listItem}</li>`;
       }
       html += `</ul>`;
     }
-    html += "</div>";
+    html += "</article>";
   }
-  html += `</div>`;
+  html += `</section>`;
 
   return html;
 }

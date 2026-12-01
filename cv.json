@@ -87,8 +87,34 @@
     "items": [
       {
         "date": {
-          "fr": "déc 2022 - Aujourd'hui",
-          "en": "dec 2022 - now"
+          "fr": "mars 2026 - aujourd'hui",
+          "en": "march 2026 - now"
+        },
+        "location": {
+          "fr": "Roxel France",
+          "en": "Roxel France"
+        },
+        "title": {
+          "fr": "Ingénieur mécatronique",
+          "en": "Mechatronics Engineer"
+        },
+        "list": {
+          "fr": [
+            "Automatique générale",
+            "Électronique générale",
+            "Ingénieurie des systèmes"
+          ],
+          "en": [
+            "Control systems",
+            "Electronics",
+            "System engineering"
+          ]
+        }
+      },
+      {
+        "date": {
+          "fr": "déc 2022 - mars 2026",
+          "en": "dec 2022 - march 2026"
         },
         "location": {
           "fr": "Beyond the Sea",
@@ -124,7 +150,7 @@
       {
         "date": {
           "fr": "2019 - 2022",
-          "en": "juil 2022"
+          "en": "2019 - 2022"
         },
         "location": {
           "fr": "Laboratoire IMS",
